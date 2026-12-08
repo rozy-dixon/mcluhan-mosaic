@@ -1,4 +1,18 @@
-how to run:
+# TODO
+
+- [ ] clean up prototype code
+- [ ] go through and tag (taggable) sources
+    - [X] folding ideas - marshall mcluhan minisode (rozy)
+- [ ] create factory functions
+- [ ] comment code for editability
+- [ ] (for fun) pixelize fonts button
+- [X] toggle tag visibility
+
+# DESIGN SPEC
+
+tag markers? perhaps using [header markers](https://una.im/scroll-target-group/) (as well or) as a template?
+
+## how to run
 
 1. initialize repo
 2. run terminal from base folder
