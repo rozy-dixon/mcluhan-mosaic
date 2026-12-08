@@ -1,0 +1,63 @@
+@font-face {
+    font-family: "Manufacturing Consent";
+    src: url('fonts/Manufacturing_Consent/ManufacturingConsent-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+#course-content {
+    padding: 10em 0;
+}
+
+#course-description {
+    color: gray;
+}
+
+body {
+    font-family: Helvetica, sans-serif;
+    max-width: 70ch;
+    min-width: 20ch;
+    margin: 0 auto;
+    background-color: #ffffff;
+    text-align: justify;
+    padding: 1em
+}
+
+article p:first-letter {
+    float: left;
+    font-family: "Manufacturing Consent", cursive;
+    font-size: 3em;
+    margin-right: .1em;
+    text-transform: uppercase;
+}
+
+h2 {
+    margin-top: 2em;
+    font-style: italic;
+}
+
+h3 {
+    margin: .5em 0 .25em 0;
+}
+
+ul {
+    margin: 0;
+}
+
+.tag-container {
+    margin-top: 1rem
+}
+
+.content-tag {
+    font-family: monospace;
+    background-color: mistyrose;
+    border-radius: 100px;
+    border: 2px solid red;
+    cursor: pointer;
+    color: red;
+    line-height: 1;
+    padding: .25rem .75rem;
+    display: inline-flex;
+    align-items: center;
+    margin: .25rem .25rem 0 0;
+}

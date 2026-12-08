@@ -1,0 +1,110 @@
+const courseContent = document.getElementById('course-content')
+
+const courseName = document.createElement("h1")
+courseName.textContent = "The McLuhan Mosaic - Winter 2027"
+courseContent.appendChild(courseName)
+
+const courseDescription = document.createElement("p")
+courseDescription.id = "course-description"
+courseDescription.textContent = "Although largely remembered for his pithy aphorism, “the medium is the message,” Marshall McLuhan produced a significant body of work across his career, encompassing a range of methods and media, from traditional academic texts to forward-thinking experiments in image, sound, and graphic design. The McLuhan Mosaic explores McLuhan’s work using his own “mosaic approach,” a method that dispenses with fixed points of view and stable meanings in favor of a relational, “kaleidoscopic” format of “perpetually interacting forms.” We will sample texts and media work across McLuhan’s career; discuss his major concepts, inspirations, and motivations; and put his methods into practice through writing and media creation, aiming to probe deeply into media in an era of transition—both in McLuhan’s time and ours."
+courseContent.appendChild(courseDescription)
+
+const class01 = {
+    title: "Introduction to McLuhan", description: "But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences that are extremely painful. Nor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure. To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? But who has any right to find fault with a man who chooses to enjoy a pleasure that has no annoying consequences, or one who avoids a pain that produces no resultant pleasure?",
+    readings: [
+        { authors: [ "Folding Ideas" ], source: "Minisode - Marshall McLuhan", date: new Date(2015), tags: [ "EXTENSIONS OF MAN" ] },
+        { source: "Heritage Minutes: Marshall McLuhan" }
+    ]
+}
+const class02 = {
+    title: "An Inventory of Effects", description: "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.",
+    readings: [
+        { source: "The Medium is the Massage", date: new Date(1967), tags: [ "EXTENSIONS OF MAN", "HOT/COOL", "THE GLOBAL VILLAGE", "THE ELECTRIC AGE" ] }
+    ]
+}
+const class03 = {
+    title: "The Mosaic Approach", description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.", readings: [
+        { source: "The Mechanical Bride", date: new Date(1951), selections: [ { heading: "Preface", pages: ["v-vi"] }, { heading: "Front Page", pages: ["2-4"] } ], tags: [ "HOT/COOL", "HYBRID ENERGY" ] },
+        { source: "Sight, Sound, and the Fury", date: new Date(1954), publication: "Mass Culture", pages: ["489-95"], tags: [ "HOT/COOL", "HYBRID ENERGY" ] },
+        { source: "The Gutenberg Galaxy", date: new Date(1962), selections: [ { heading: "Introduction" }, { heading: "Prologue", pages: ["1-9"] }, { pages: "124-36" } ]},
+        { authors: [ "McLuhan", "Logan" ], source: "Alphabet, Mother of Invention", date: new Date(1977), publication: "ETC Vol.34", pages: ["373-83"] }
+    ]
+}
+const class04 = {
+    title: "Until the Tumblers Fall", description: "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?",
+    readings: [
+        { source: "Playboy Interview: Marshall McLuhan", date: new Date(1969), publication: "Playboy", pages: [ "53-78", "158" ]}
+    ]
+}
+const class05 = {
+    title: "Vortex", description: "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.",
+    readings: [
+        { authors: [ "Poe" ], source: "A Descent into the Maelström", date: new Date(1841) },
+        { authors: [ "Lewis" ], source: "Blast", pages: ["1-42"] },
+        { source: "Counterblast 1954 Edition", date: new Date(2011), selections: [ { heading: "W. Terrence Gordon, “From Blast to Counterblast”", pages: [ "v-xi" ]}, { heading: "“Counterblast,” “Media Log,” and “Five Sovereign Fingers Taxed the Breath”" } ] },
+        { authors: ["McLuhan", "Parker"], source: "Counterblast", date: new Date(1969), selections: [ {heading: "Five Sovereign Fingers Taxed the Breath", pages: ["4-7"]}, {heading: "Media Log", pages: ["47-56"]}]}
+    ]
+}
+const class06 = {
+    title: "Classroom Without Walls", description: "On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue; and equal blame belongs to those who fail in their duty through weakness of will, which is the same as saying through shrinking from toil and pain. These cases are perfectly simple and easy to distinguish. In a free hour, when our power of choice is untrammelled and when nothing prevents our being able to do what we like best, every pleasure is to be welcomed and every pain avoided. But in certain circumstances and owing to the claims of duty or the obligations of business it will frequently occur that pleasures have to be repudiated and annoyances accepted. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains.",
+    readings: [
+        { source: "Cybernetics and Human Culture", date: new Date(1964), publication: "Understanding Me" }
+    ]
+}
+const class07 = {
+    title: "Extensions of Man", description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
+}
+
+courseElements = [
+    class01, class02, class03, class04, class05, class06, class07
+]
+
+courseElements.forEach(element => {
+    const header = document.createElement("h2")
+    header.textContent = element.title
+    courseContent.appendChild(header)
+
+    const article = document.createElement("article")
+    const description = document.createElement("p")
+    description.textContent = element.description
+    article.appendChild(description)
+    courseContent.appendChild(article)
+
+    if (!element.readings) return
+
+    element.readings.forEach(reading => {
+        if (reading.tags) {
+            const tagContainer = document.createElement('div')
+            tagContainer.classList.add("tag-container")
+            reading.tags.forEach(tag => {
+                const pill = document.createElement("a")
+                pill.textContent = tag
+                pill.classList.add("content-tag")
+                tagContainer.appendChild(pill)
+            })
+            courseContent.appendChild(tagContainer)
+        }
+        
+        const header = document.createElement("h3")
+        if (reading.date) header.textContent = reading.source + ` (${reading.date.getFullYear()})`
+        else header.textContent = reading.source
+        courseContent.appendChild(header)
+
+        if (reading.selections) {
+            const selectionList = document.createElement("ul")
+
+            reading.selections.forEach(selection => {
+                const item = document.createElement("li")
+                if (selection.heading && selection.pages) item.textContent = `"${selection.heading}," pp. ${selection.pages}`
+                else if (selection.heading) item.textContent = `"${selection.heading}"`
+                else if (selection.pages) item.textContent = `pp. ${selection.pages}`
+                selectionList.appendChild(item)
+            })
+
+            courseContent.appendChild(selectionList)
+        }
+    })
+})
+
+const tags = document.getElementsByClassName("content-tag")
+console.log(tags)
