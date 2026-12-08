@@ -1,23 +1,31 @@
 # TODO
 
 - [ ] clean up prototype code
+    - [ ] fix date functionality
+    - [ ] edit source type functionality
+    - [ ] create factory functions
+    - [ ] comment code for editability (rozy)
+    - [ ] break up js into a multi-file structure
 - [ ] go through and tag (taggable) sources
     - [X] folding ideas - marshall mcluhan minisode (rozy)
-- [ ] create factory functions
-- [ ] comment code for editability
 - [ ] (for fun) pixelize fonts button
 - [X] toggle tag visibility
 - [ ] when selecting a tag, highlight related reading in matching background color
 - [ ] audit colors
-- [ ] borrow tags from mcluhan explosion casebook
+- [ ] borrow tags from mcluhan explosion casebook (nathan)
 - [ ] add up and down arrow functionality when selecting tags
 - [ ] add class archive section
 - [ ] perhaps link to McLuhan Mosaic digital humanities ideas?
     - [ ] gutenberg galaxy field view
+- [ ] add learning objectives
+- [ ] write descriptions for classes
 
 # DESIGN SPEC
 
 tag markers? perhaps using [header markers](https://una.im/scroll-target-group/) (as well or) as a template?
+
+> [!IMPORTANT]
+> *keep Gen AI out of the repo, unless it is small and well documented. it's nice to have clarity in these matters.*
 
 ## how to run
 
