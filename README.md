@@ -1,7 +1,7 @@
 # TODO
 
 - [ ] clean up prototype code
-    - [ ] fix date functionality (rozy)
+    - [X] fix date functionality (rozy)
     - [ ] edit source type functionality
     - [ ] create factory functions
         - [ ] rename confusing objects
