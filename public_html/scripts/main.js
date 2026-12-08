@@ -1,7 +1,29 @@
+// #region BASIC DETAILS SETUP
+
+// main div to add all content to
 const courseContent = document.getElementById('course-content')
 
+// set course name, could be moved into index.html
+const courseName = document.createElement("h1")
+courseName.textContent = "The McLuhan Mosaic - Winter 2027"
+courseContent.appendChild(courseName)
+
+// set course description, could also be moved into index.html
+const courseDescription = document.createElement("p")
+courseDescription.id = "course-description"
+courseDescription.textContent = "Although largely remembered for his pithy aphorism, “the medium is the message,” Marshall McLuhan produced a significant body of work across his career, encompassing a range of methods and media, from traditional academic texts to forward-thinking experiments in image, sound, and graphic design. The McLuhan Mosaic explores McLuhan’s work using his own “mosaic approach,” a method that dispenses with fixed points of view and stable meanings in favor of a relational, “kaleidoscopic” format of “perpetually interacting forms.” We will sample texts and media work across McLuhan’s career; discuss his major concepts, inspirations, and motivations; and put his methods into practice through writing and media creation, aiming to probe deeply into media in an era of transition—both in McLuhan’s time and ours."
+courseContent.appendChild(courseDescription)
+
+// #endregion
+
+// #region TAG INITIALIZATION SETUP
+
+// selected tag is undefined until a tag element is clicked
+// in which case the selected tag is set to the tag element's
+// classList[0] element.
 let selectedTag = undefined
 
+// temp tag list, needs to be swapped to the casebook's examples
 const tagList = {
     extensionsOfMan: { title: "EXTENSIONS OF MAN", className: "extensionsOfMan" },
     hotAndCool: { title: "HOT/COOL", className: "hotAndCool" },
@@ -10,14 +32,25 @@ const tagList = {
     theElectricAge: { title: "THE ELECTRIC AGE", className: "theElectricAge" }
 }
 
-const courseName = document.createElement("h1")
-courseName.textContent = "The McLuhan Mosaic - Winter 2027"
-courseContent.appendChild(courseName)
+// #endregion
 
-const courseDescription = document.createElement("p")
-courseDescription.id = "course-description"
-courseDescription.textContent = "Although largely remembered for his pithy aphorism, “the medium is the message,” Marshall McLuhan produced a significant body of work across his career, encompassing a range of methods and media, from traditional academic texts to forward-thinking experiments in image, sound, and graphic design. The McLuhan Mosaic explores McLuhan’s work using his own “mosaic approach,” a method that dispenses with fixed points of view and stable meanings in favor of a relational, “kaleidoscopic” format of “perpetually interacting forms.” We will sample texts and media work across McLuhan’s career; discuss his major concepts, inspirations, and motivations; and put his methods into practice through writing and media creation, aiming to probe deeply into media in an era of transition—both in McLuhan’s time and ours."
-courseContent.appendChild(courseDescription)
+// #region CLASS BUILDS
+
+/**
+ * @description
+ * 
+ * base object contains title of the class, an optional description,
+ * then optional assigned reading list.
+ * 
+ * reading list contains objects with optional author elements (arr),
+ * the source title,the optional date, and an optional tag list, which
+ * uses the tagList object elements matched to the class names.
+ * it also contains an optional publication, if the assigned item appears
+ * in an anthology, collection, or magazine.
+ * another optional element, selections, display the selection heading and
+ * an array of (str) page numbers. these populate an unordered list and are
+ * *not* tagged individually.
+ */
 
 const class01 = {
     title: "Introduction to McLuhan", description: "But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences that are extremely painful. Nor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure. To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? But who has any right to find fault with a man who chooses to enjoy a pleasure that has no annoying consequences, or one who avoids a pain that produces no resultant pleasure?",
@@ -65,45 +98,72 @@ const class07 = {
     title: "Extensions of Man", description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
 }
 
+// all classes ready to populate the main page
 courseElements = [
     class01, class02, class03, class04, class05, class06, class07
 ]
 
+// #endregion
+
+// #region FACTORY FUNCTIONS
+
+// runs through class objects
 courseElements.forEach(element => {
+    // display title
     const header = document.createElement("h2")
     header.textContent = element.title
     courseContent.appendChild(header)
 
+    // create article to place description in, to ensure that
+    // *only* the first character is styled.
     const article = document.createElement("article")
     const description = document.createElement("p")
     description.textContent = element.description
     article.appendChild(description)
     courseContent.appendChild(article)
 
+    // return if there are no assigned readings in a week
     if (!element.readings) return
 
+    // go through assigned readings,
+    // mainly displaying tags, details, and listed selections
     element.readings.forEach(reading => {
+        // display tags on a horizontal plane ('a' tag is vital)
         if (reading.tags) {
+            // a tag container specifies margin and padding
             const tagContainer = document.createElement('div')
             tagContainer.classList.add("tag-container")
+            
             reading.tags.forEach(tag => {
                 const pill = document.createElement("a")
+                // each tag takes a title,
                 pill.textContent = tag.title
+                // a specific class name, and a totalized content tag
+                // which should eventually be collapsed into one to
+                // ensure there are fewer chances for bugs with arr order
                 pill.classList.add(tag.className)
                 pill.classList.add("content-tag")
+
                 tagContainer.appendChild(pill)
             })
+            // tag container could be appended to a class div instead
             courseContent.appendChild(tagContainer)
         }
         
+        // for each reading, display its
+        // title, publication, authors, and date
         const header = document.createElement("h3")
         if (reading.date) header.textContent = reading.source + ` (${reading.date.getFullYear()})`
         else header.textContent = reading.source
+        // and append it to the course content div
         courseContent.appendChild(header)
 
+        // if the reading is broken down into selections,
+        // they will appear as an unordered list (which)
+        // could be ordered instead if that's preferred
         if (reading.selections) {
             const selectionList = document.createElement("ul")
-
+            // each selection should contain the name and pages
             reading.selections.forEach(selection => {
                 const item = document.createElement("li")
                 if (selection.heading && selection.pages) item.textContent = `"${selection.heading}," pp. ${selection.pages}`
@@ -111,25 +171,50 @@ courseElements.forEach(element => {
                 else if (selection.pages) item.textContent = `pp. ${selection.pages}`
                 selectionList.appendChild(item)
             })
-
+            // and should be appended to the course content div
+            // which could be swapped for a smaller div instead
             courseContent.appendChild(selectionList)
         }
     })
 })
 
+// #endregion
+
+// #region TAG FUNCTIONALITY
+
+/**
+ * @description
+ * 
+ * each tag has the capacity to toggle the opacity of each other tag
+ * when a tag is clicked, it becomes focused, so each other tag type
+ * has its opacity lowered.
+ * if another tag is clicked, that tag becomes focused.
+ * if the same tag is clicked, focus is lost and the selected tag
+ * becomes undefined.
+ */
+
+// tags are created in factory functions, so tags need to be listed and
+// editted after the factory functions build the intial, non-functional
+// class elements
 const tags = document.getElementsByClassName("content-tag")
+
+// create an array from the tags *collection*.
 Array.from(tags).forEach(tag => {
+    // add event listener to 'a' type element
     tag.addEventListener('click', () => {
+        // if the selected tag is another or there is no selected tag
         if (selectedTag != tag.classList[0] || selectedTag == undefined) {
+            // then the selected tag variable defined at the top of the file
+            // is set to the clicked tags class name, set in the factory functions.
             selectedTag = tag.classList[0]
+            // go through all of the tags and edit their opacity accordingly
             Array.from(tags).forEach(otherTag => {
-                if (otherTag.classList[0] != selectedTag) {
-                    otherTag.style.opacity = .15
-                } else {
-                    otherTag.style.opacity = 1
-                }
+                if (otherTag.classList[0] != selectedTag) otherTag.style.opacity = .15
+                else otherTag.style.opacity = 1
             })
         } else {
+            // if the previously selected tag is clicked again, no tag is
+            // selected any longer, so all tags should be ful opacity.
             selectedTag = undefined
             Array.from(tags).forEach(otherTag => {
                 otherTag.style.opacity = 1
@@ -137,3 +222,5 @@ Array.from(tags).forEach(tag => {
         }
     })
 })
+
+// #endregion

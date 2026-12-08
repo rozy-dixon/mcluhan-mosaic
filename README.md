@@ -1,10 +1,11 @@
 # TODO
 
 - [ ] clean up prototype code
-    - [ ] fix date functionality
+    - [ ] fix date functionality (rozy)
     - [ ] edit source type functionality
     - [ ] create factory functions
-    - [ ] comment code for editability (rozy)
+        - [ ] rename confusing objects
+    - [X] comment code for editability (rozy)
     - [ ] break up js into a multi-file structure
 - [ ] go through and tag (taggable) sources
     - [X] folding ideas - marshall mcluhan minisode (rozy)
@@ -19,6 +20,10 @@
     - [ ] gutenberg galaxy field view
 - [ ] add learning objectives
 - [ ] write descriptions for classes
+- [ ] set up requirements in factory functions
+    - [ ] require class title
+    - [ ] allow class description to be optional
+- [ ] add prettier
 
 # DESIGN SPEC
 
