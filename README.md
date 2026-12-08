@@ -12,8 +12,8 @@
 - [ ] (for fun) pixelize fonts button
 - [X] toggle tag visibility
 - [ ] when selecting a tag, highlight related reading in matching background color
-- [ ] audit colors
 - [ ] borrow tags from mcluhan explosion casebook (nathan)
+    - [ ] audit colors
 - [ ] add up and down arrow functionality when selecting tags
 - [ ] add class archive section
 - [ ] perhaps link to McLuhan Mosaic digital humanities ideas?
