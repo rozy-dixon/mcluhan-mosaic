@@ -7,6 +7,9 @@
 - [ ] comment code for editability
 - [ ] (for fun) pixelize fonts button
 - [X] toggle tag visibility
+- [ ] when selecting a tag, highlight related reading in matching background color
+- [ ] audit colors
+- [ ] borrow tags from mcluhan explosion casebook
 
 # DESIGN SPEC
 
