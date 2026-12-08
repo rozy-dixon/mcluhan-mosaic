@@ -10,6 +10,10 @@
 - [ ] when selecting a tag, highlight related reading in matching background color
 - [ ] audit colors
 - [ ] borrow tags from mcluhan explosion casebook
+- [ ] add up and down arrow functionality when selecting tags
+- [ ] add class archive section
+- [ ] perhaps link to McLuhan Mosaic digital humanities ideas?
+    - [ ] gutenberg galaxy field view
 
 # DESIGN SPEC
 
