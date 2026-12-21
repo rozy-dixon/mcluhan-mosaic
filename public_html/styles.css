@@ -31,7 +31,7 @@
 }
 
 #course-description {
-    color: gray;
+    color: rgb(216, 81, 135);
 }
 
 body {
@@ -81,15 +81,19 @@ ul {
     margin: .25rem .25rem 0 0;
 }
 
+.content-tag:hover {
+    background-color: white;
+}
+
 /* REGION */
 
-.extensionsOfMan {
+.mosaic {
     color: rgb(216, 81, 135);
     background-color: rgb(255, 240, 163);
     border: 2px solid rgb(216, 81, 135);
 }
 
-.hotAndCool {
+.hotCool {
     color: rgb(85, 110, 10);
     background-color: rgb(246, 200, 240);
     border: 2px solid rgb(85, 110, 10);
@@ -101,13 +105,55 @@ ul {
     border: 2px solid rgb(211, 67, 0);
 }
 
-.hybridEnergy {
+.theGutenbergEra {
     color: rgb(99, 0, 211);
     background-color: rgb(255, 220, 206);
     border: 2px solid rgb(99, 0, 211);
 }
 
 .theElectricAge {
+    color: rgb(204, 61, 0);
+    background-color: rgb(183, 229, 241);
+    border: 2px solid rgb(204, 61, 0);
+}
+
+.figureGround {
+    color: rgb(204, 61, 0);
+    background-color: rgb(183, 229, 241);
+    border: 2px solid rgb(204, 61, 0);
+}
+
+.tetrads {
+    color: rgb(204, 61, 0);
+    background-color: rgb(183, 229, 241);
+    border: 2px solid rgb(204, 61, 0);
+}
+
+.rolesJobs {
+    color: rgb(204, 61, 0);
+    background-color: rgb(183, 229, 241);
+    border: 2px solid rgb(204, 61, 0);
+}
+
+.literacy {
+    color: rgb(204, 61, 0);
+    background-color: rgb(183, 229, 241);
+    border: 2px solid rgb(204, 61, 0);
+}
+
+.vortex {
+    color: rgb(204, 61, 0);
+    background-color: rgb(183, 229, 241);
+    border: 2px solid rgb(204, 61, 0);
+}
+
+.mitm {
+    color: rgb(204, 61, 0);
+    background-color: rgb(183, 229, 241);
+    border: 2px solid rgb(204, 61, 0);
+}
+
+.classroom {
     color: rgb(204, 61, 0);
     background-color: rgb(183, 229, 241);
     border: 2px solid rgb(204, 61, 0);
