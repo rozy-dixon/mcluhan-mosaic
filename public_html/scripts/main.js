@@ -11,7 +11,7 @@ courseContent.appendChild(courseName)
 // set course description, could also be moved into index.html
 const courseDescription = document.createElement("p")
 courseDescription.id = "course-description"
-courseDescription.textContent = "Although largely remembered for his pithy aphorism, “the medium is the message,” Marshall McLuhan produced a significant body of work across his career, encompassing a range of methods and media, from traditional academic texts to forward-thinking experiments in image, sound, and graphic design. The McLuhan Mosaic explores McLuhan’s work using his own “mosaic approach,” a method that dispenses with fixed points of view and stable meanings in favor of a relational, “kaleidoscopic” format of “perpetually interacting forms.” We will sample texts and media work across McLuhan’s career; discuss his major concepts, inspirations, and motivations; and put his methods into practice through writing and media creation, aiming to probe deeply into media in an era of transition—both in McLuhan’s time and ours."
+courseDescription.textContent = `Although largely remembered for his pithy aphorism, “the medium is the message,” Marshall McLuhan produced a significant body of work across his career, encompassing a range of methods and media, from traditional academic texts to forward-thinking experiments in image, sound, and graphic design. The McLuhan Mosaic explores McLuhan’s work using his own “mosaic approach,” a method that dispenses with fixed points of view and stable meanings in favor of a relational, “kaleidoscopic” format of “perpetually interacting forms.” We will sample texts and media work across McLuhan’s career; discuss his major concepts, inspirations, and motivations; and put his methods into practice through writing and media creation, aiming to probe deeply into media in an era of transition—both in McLuhan’s time and ours.`
 courseContent.appendChild(courseDescription)
 
 // #endregion
@@ -35,7 +35,7 @@ const tagList = {
     rolesJobs: { title: "ROLES V. JOBS", className: "rolesJobs" },
     literacy: { title: "LITERACY", className: "literacy" },
     vortex: { title: "VORTEX", className: "vortex" },
-    mitm: { title: "THE MEDIUM IS THE MESSAGE", className: "mitm" },
+    mitm: { title: "MITM", className: "mitm" },
     classroom: { title: "THE CLASSROOM", className: "classroom" }
 }
 
@@ -64,26 +64,62 @@ const tagList = {
  */
 
 const class01 = {
-    title: "Introduction to McLuhan", description: "But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences that are extremely painful. Nor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure. To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? But who has any right to find fault with a man who chooses to enjoy a pleasure that has no annoying consequences, or one who avoids a pain that produces no resultant pleasure?",
+    header: 'The McLuhan Mosaic',
+    description: null,
     readings: [
-        { authors: [ "Folding Ideas" ], source: "Minisode - Marshall McLuhan", date: new Date(2015, null), tags: [ tagList.mitm ] },
-        { source: "Heritage Minutes: Marshall McLuhan" }
+        { title: 'Minisode - The Medium is the Message', authors: 'Folding Ideas', date: new Date(2015, 10, 25), tags: [ tagList.mitm, tagList.hotCool ], type: 'video', link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/watch%3Fv%3DOseOb_wBsi4&ved=2ahUKEwiSlO2OzceYAxX9mYkEHcSIGPkQtwJ6BAgpEAI&usg=AOvVaw1jWYYeAMeERuwCsmRhhQ42' },
+        { title: 'Heritage Minutes: Marshall McLuhan', authors: 'Historica Canada', date: new Date(1990, null), tags: [ tagList.mitm, tagList.hotCool ], type: 'video', link: 'https://www.historicacanada.ca/productions/minutes/marshall-mcluhan' }
     ]
 }
+
 const class02 = {
-    title: "An Inventory of Effects", description: "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.",
+    header: 'An Inventory of Effects',
+    description: 'To prepare for this class period, you will read, watch, and listen to alternate versions of <i>The Medium is the Massage</i>. The first listed item refers to the book, which you will have purchased prior to the beginning of class. The second listed item refers to the documentary. The third listed item refers to the audio recording. All were published in 1967.',
     readings: [
-        { source: "The Medium is the Massage", date: new Date(1967, null), tags: [ tagList.mitm, tagList.hotCool, tagList.theGlobalVillage, tagList.theElectricAge ] }
+        { title: 'The Medium is the Massage', date: new Date(1967, null), tags: [ tagList.mitm, tagList.hotCool ], type: 'book' },
+        { title: 'This Is Marshall McLuhan - The Medium Is The Massage (1967)', type: 'video', link: 'https://www.youtube.com/watch?v=cFwVCHkL-JU' },
+        { title: 'The Medium is the Massage', date: new Date(1967, null), type: 'audio', link: 'https://www.ubu.com/sound/mcluhan.html'}
     ]
 }
+
 const class03 = {
-    title: "The Mosaic Approach", description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.", readings: [
-        { source: "The Mechanical Bride", date: new Date(1951, null), selections: [ { heading: "Preface", pages: ["v-vi"] }, { heading: "Front Page", pages: ["2-4"] } ], tags: [ tagList.hotCool, tagList.classroom ] },
-        { source: "Sight, Sound, and the Fury", date: new Date(1954, null), publication: "Mass Culture", pages: ["489-95"], tags: [ tagList.figureGround, tagList.tetrads ] },
-        { source: "The Gutenberg Galaxy", date: new Date(1962, null), selections: [ { heading: "Introduction" }, { heading: "Prologue", pages: ["1-9"] }, { pages: "124-36" } ]},
-        { authors: [ "McLuhan", "Logan" ], source: "Alphabet, Mother of Invention", date: new Date(1977, null), publication: "ETC Vol.34", pages: ["373-83"] }
+    header: 'The Mosaic Approach',
+    description: null,
+    readings: [
+        { title: 'Take Today: The Executive as Dropout', date: new Date(1972, null), tags: [ tagList.mitm, tagList.hotCool ], type: 'book', selections: [
+            { title: 'Pro-log to Exploration', pages: [[3, 6]] },
+            { title: 'Bridges for Everyman', pages: [[7, 11]] },
+            { title: 'Sampler for Eager Readers', pages: [[12]] },
+            { title: 'Management as Borrowing, Burrowing, Barrowing', pages: [[13, 14]] }
+        ]},
+        { title: 'The Mechanical Bride', date: new Date(1951, null), tags: [ tagList.mitm, tagList.hotCool ], type: 'book', selections: [
+            { title: 'Preface', pages: [['v', 'vi']] },
+            { title: 'Front Page', pages: [[2, 4]] }
+        ]},
+        { authors: 'Rosenberg & White (eds.)', title: 'Mass Culture', date: new Date(1957, null), tags: [ tagList.mitm, tagList.hotCool ], type: 'book', selections: [
+            { authors: 'McLuhan', title: 'Sight, Sound, and the Fury', pages: [[489, 495]], date: new Date(1954, null) }
+        ]},
+        { authors: 'Levinson', title: 'Marshall McLuhan and Computer Conferencing', in: 'IEEE Transactions on Professional Communications', date: new Date(1986, null), pages: [[9, 11]], type: 'journal' },
+        { title: 'The Gutenberg Galaxy', date: new Date(1962, null), type: 'book', selections: [
+            { title: 'Introduction' },
+            { title: 'Prologue', pages: [[1, 9]] },
+            { pages: [[124, 136]] }
+        ]},
+        { authors: 'McLuhan & Logan', title: 'Alphabet, Mother of Invention', in: 'ETC', date: new Date(1977, null), pages: [[323, 383]], type: 'journal' }
     ]
 }
+
+const class10 = {
+    header: 'Laws of Media',
+    description: null,
+    readings: [
+        { title: 'From Cliché to Archetype', date: new Date(1970, null), type: 'book', selections: [
+            { title: 'Fundamentals', pages: [['xiii']] }
+        ]}
+    ]
+}
+
+/*
 const class04 = {
     title: "Until the Tumblers Fall", description: "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?",
     readings: [
@@ -107,35 +143,155 @@ const class06 = {
 }
 const class07 = {
     title: "Extensions of Man", description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
-}
+} */
 
 // all classes ready to populate the main page
-courseElements = [
-    class01, class02, class03, class04, class05, class06, class07
-]
+classElements = [ class01, class02, class03, class10 ]
 
 // #endregion
 
 // #region FACTORY FUNCTIONS
 
 // runs through class objects
-courseElements.forEach(element => {
-    // display title
-    const header = document.createElement("h2")
-    header.textContent = element.title
-    courseContent.appendChild(header)
+classElements.forEach(element => {
+    const classContent = document.createElement('div')
 
-    // create article to place description in, to ensure that
-    // *only* the first character is styled.
-    const article = document.createElement("article")
-    const description = document.createElement("p")
-    description.textContent = element.description
+    // display class header
+    const header = document.createElement('h2')
+    header.textContent = element.header
+    classContent.appendChild(header)
+
+    // create article to place description,
+    // in order to ensure that *only* the first character is styled.
+    // all readings will be appended to article element.
+    const article = document.createElement('article')
+    const description = document.createElement('p')
+    description.innerHTML = element.description
     article.appendChild(description)
-    courseContent.appendChild(article)
+    classContent.appendChild(article)
 
-    // return if there are no assigned readings in a week
     if (!element.readings) return
 
+    appendAssignedReadings(element.readings, classContent)
+
+    courseContent.appendChild(classContent)
+})
+
+function appendAssignedReadings(readings, classContent) {
+    readings.forEach(reading => {
+        if (reading.type == 'video' || reading.type == 'audio') classContent.append(addDigital(reading))
+        else if (reading.type == 'book') classContent.append(addBook(reading))
+        else if (reading.type == 'journal') classContent.append(addJournal(reading))
+    })
+}
+
+function addBook(reading) {
+    const item = document.createElement('div')
+    item.classList.add('assigned-reading-item')
+
+    reading.authors ? itemText = `${reading.authors}, <i>${reading.title}</i>` : itemText = `<i>${reading.title}</i>`
+    assembleHeader(itemText, item, reading)
+
+    addSelections(item, reading)
+
+    addTags(item, reading)
+
+    return item
+}
+
+function addDigital(reading) {
+    const item = document.createElement('div')
+    item.classList.add('assigned-reading-item')
+
+    reading.authors ? itemText = `${reading.authors}, "${reading.title}"` : itemText = `"${reading.title}"`
+    assembleHeader(itemText, item, reading)
+
+    addTags(item, reading)
+
+    return item
+}
+
+function addJournal(reading) {
+    const item = document.createElement('div')
+    item.classList.add('assigned-reading-item')
+
+    reading.authors ? itemText = `${reading.authors}, "${reading.title}" in <i>${reading.in}</i>` : itemText = `"${reading.title}" in <i>${reading.in}</i>`
+    assembleHeader(itemText, item, reading)
+
+    addTags(item, reading)
+
+    return item
+}
+
+function addTags(item, reading) {
+    if (!reading.tags) return
+
+    // a tag container specifies margin and padding
+    const tagContainer = document.createElement('div')
+    tagContainer.classList.add('tag-container')
+    
+    reading.tags.forEach(tag => {
+        const pill = document.createElement("a")
+        // each tag takes a title,
+        pill.textContent = tag.title
+        // a specific class name, and a totalized content tag
+        // which should eventually be collapsed into one to
+        // ensure there are fewer chances for bugs with arr order
+        pill.classList.add(tag.className)
+        pill.classList.add("content-tag")
+
+        tagContainer.appendChild(pill)
+    })
+    // tag container could be appended to a class div instead
+    item.appendChild(tagContainer)
+}
+
+function assembleHeader(itemText, item, reading) {
+    if (reading.date) itemText += ` (${reading.date.getFullYear()})`
+
+    const title = document.createElement('h3')
+    title.innerHTML = itemText
+
+    addLink(reading, title)
+
+    item.append(title)
+}
+
+function addLink(reading, title) {
+    if (!reading.link) return
+
+    title.textContent += ' '
+
+    const link = document.createElement('a')
+    link.href = reading.link
+    link.textContent = 'link'
+
+    title.append(link)
+}
+
+// [ ] fix commas
+function addSelections(item, reading) {
+    if (!reading.selections) return
+
+    const ul = document.createElement('ul')
+    reading.selections.forEach(selection => {
+        const li = document.createElement('li')
+        if (selection.authors) li.textContent += `${selection.authors}, `
+        if (selection.title) li.textContent += `"${selection.title}" `
+        if (selection.date) li.textContent += `(${selection.date.getFullYear()}) `
+        if (selection.pages) {
+            selection.pages.forEach(excerpt => {
+                excerpt.length > 1 ? li.textContent += `pp. ${excerpt[0]}-${excerpt[1]}` : li.textContent += `p. ${excerpt[0]}`
+            })
+        }
+        ul.appendChild(li)
+    })
+    
+    item.appendChild(ul)
+}
+
+// runs through class objects
+/* courseElements.forEach(element => {
     // go through assigned readings,
     // mainly displaying tags, details, and listed selections
     element.readings.forEach(reading => {
@@ -187,7 +343,7 @@ courseElements.forEach(element => {
             courseContent.appendChild(selectionList)
         }
     })
-})
+}) */
 
 // #endregion
 
