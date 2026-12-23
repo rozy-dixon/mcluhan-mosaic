@@ -65,18 +65,20 @@ const tagList = {
 
 const class01 = {
     header: 'The McLuhan Mosaic',
-    description: null,
+    description: `During the first week of this inaugural class, you will be focusing on sharing your understandings of McLuhan, whether or not you've explored much of his works at all, and listening to other versions of the same interpretation. As is the tendency with such prominent intellects, there is a rendering of "Marshall McLuhan" in the public consciousness that each of us can contribute a piece of, regardless of our formal familiarity. It may not be comprehensive or true to his self, but it is absolutely a start.`,
+    date: new Date(2027, 0, 5),
     readings: [
-        { title: 'Minisode - The Medium is the Message', authors: 'Folding Ideas', date: new Date(2015, 10, 25), tags: [ tagList.mitm, tagList.hotCool ], type: 'video', link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/watch%3Fv%3DOseOb_wBsi4&ved=2ahUKEwiSlO2OzceYAxX9mYkEHcSIGPkQtwJ6BAgpEAI&usg=AOvVaw1jWYYeAMeERuwCsmRhhQ42' },
-        { title: 'Heritage Minutes: Marshall McLuhan', authors: 'Historica Canada', date: new Date(1990, null), tags: [ tagList.mitm, tagList.hotCool ], type: 'video', link: 'https://www.historicacanada.ca/productions/minutes/marshall-mcluhan' }
+        { title: 'Minisode - The Medium is the Message', authors: 'Folding Ideas', date: new Date(2015, 10, 25), tags: [ tagList.mitm ], type: 'video', link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/watch%3Fv%3DOseOb_wBsi4&ved=2ahUKEwiSlO2OzceYAxX9mYkEHcSIGPkQtwJ6BAgpEAI&usg=AOvVaw1jWYYeAMeERuwCsmRhhQ42' },
+        { title: 'Heritage Minutes: Marshall McLuhan', authors: 'Historica Canada', date: new Date(1990, null), tags: [ tagList.mitm, tagList.theGutenbergEra, tagList.theElectricAge ], type: 'video', link: 'https://www.historicacanada.ca/productions/minutes/marshall-mcluhan' }
     ]
 }
 
 const class02 = {
     header: 'An Inventory of Effects',
     description: 'To prepare for this class period, you will read, watch, and listen to alternate versions of <i>The Medium is the Massage</i>. The first listed item refers to the book, which you will have purchased prior to the beginning of class. The second listed item refers to the documentary. The third listed item refers to the audio recording. All were published in 1967.',
+    date: new Date(2027, 0, 7),
     readings: [
-        { title: 'The Medium is the Massage', date: new Date(1967, null), tags: [ tagList.mitm, tagList.hotCool ], type: 'book' },
+        { title: 'The Medium is the Massage', date: new Date(1967, null), tags: [ tagList.mitm, tagList.theElectricAge, tagList.theGlobalVillage, tagList.literacy ], type: 'book' },
         { title: 'This Is Marshall McLuhan - The Medium Is The Massage (1967)', type: 'video', link: 'https://www.youtube.com/watch?v=cFwVCHkL-JU' },
         { title: 'The Medium is the Massage', date: new Date(1967, null), type: 'audio', link: 'https://www.ubu.com/sound/mcluhan.html'}
     ]
@@ -85,18 +87,19 @@ const class02 = {
 const class03 = {
     header: 'The Mosaic Approach',
     description: null,
+    date: new Date(2027, 0, 12),
     readings: [
-        { title: 'Take Today: The Executive as Dropout', date: new Date(1972, null), tags: [ tagList.mitm, tagList.hotCool ], type: 'book', selections: [
+        { title: 'Take Today: The Executive as Dropout', date: new Date(1972, null), type: 'book', selections: [
             { title: 'Pro-log to Exploration', pages: [[3, 6]] },
             { title: 'Bridges for Everyman', pages: [[7, 11]] },
             { title: 'Sampler for Eager Readers', pages: [[12]] },
             { title: 'Management as Borrowing, Burrowing, Barrowing', pages: [[13, 14]] }
         ]},
-        { title: 'The Mechanical Bride', date: new Date(1951, null), tags: [ tagList.mitm, tagList.hotCool ], type: 'book', selections: [
+        { title: 'The Mechanical Bride', date: new Date(1951, null), type: 'book', selections: [
             { title: 'Preface', pages: [['v', 'vi']] },
             { title: 'Front Page', pages: [[2, 4]] }
         ]},
-        { authors: 'Rosenberg & White (eds.)', title: 'Mass Culture', date: new Date(1957, null), tags: [ tagList.mitm, tagList.hotCool ], type: 'book', selections: [
+        { authors: 'Rosenberg & White (eds.)', title: 'Mass Culture', date: new Date(1957, null), type: 'book', selections: [
             { authors: 'McLuhan', title: 'Sight, Sound, and the Fury', pages: [[489, 495]], date: new Date(1954, null) }
         ]},
         { authors: 'Levinson', title: 'Marshall McLuhan and Computer Conferencing', in: 'IEEE Transactions on Professional Communications', date: new Date(1986, null), pages: [[9, 11]], type: 'journal' },
@@ -106,6 +109,58 @@ const class03 = {
             { pages: [[124, 136]] }
         ]},
         { authors: 'McLuhan & Logan', title: 'Alphabet, Mother of Invention', in: 'ETC', date: new Date(1977, null), pages: [[323, 383]], type: 'journal' }
+    ]
+}
+
+const class04 = {
+    header: 'Until the Tumblers Fall',
+    description: null,
+    date: new Date(2027, 0, 14),
+    readings: [
+        { title: 'Playboy Interview: Marshall McLuhan', in: 'Playboy', date: new Date(1969, 3), pages: [[53, 78], [158]], type: 'magazine'}
+    ]
+}
+
+const class05 = {
+    header: 'Vortex',
+    description: `Pages 12 to 28 of <i>Counterblast 1954 Edition</i> contain "Counterblast," "Media Log," and "Five Sovereign Fingers Taxed the Breath." McLuhan and Parker's <i>Counterblast</i> from 1969 contains "Five Sovereign Fingers Taxed the Breath" and "Media Log" and are assigned for comparison.`,
+    date: new Date(2027, 0, 19),
+    readings: [
+        { authors: 'Poe', title: 'Descent into the Maelström', date: new Date(1841, null), pages: [[1, 51]], type: 'book'},
+        { authors: 'Lewis', title: ' Blast', date: new Date(1914, null), pages: [[1, 42]], tags: [ tagList.vortex ], type: 'book'},
+        { title: ' Counterblast 1954 Edition', date: new Date(2011, null), tags: [ tagList.vortex ], type: 'book', selections: [
+            { authors: 'Gordon', title: 'From Blast to Counterblast', pages: [['v', 'xi']] },
+            { pages: [[12, 28]] }
+        ]},
+        { authors: 'McLuhan & Parker', title: 'Counterblast', date: new Date(1969, null), tags: [ tagList.vortex ], type: 'book', selections: [
+            { title: 'Five Sovereign Fingers Taxed the Breath', pages: [[4, 7]] },
+            { title: 'Media Log', pages: [[47, 56]] }
+        ]},
+    ]
+}
+
+const class06 = {
+    header: 'Classroom Without Walls',
+    description: null,
+    date: new Date(2027, 0, 21),
+    readings: [
+        { authors: 'M. McLuhan, Hutchon, & E. McLuhan', title: 'City as Classroom', date: new Date(1977, null), type: 'book', selections: [
+            { title: 'Introduction: What’s in a school', pages: [[1, 5]] },
+            { title: '1 Training Perception', pages: [[7, 29]] }
+        ]},
+        { authors: 'Cavell (ed.)', title: 'On the Nature of Media', date: new Date(2016, null), type: 'book', selections: [
+            { authors: 'McLuhan', title: 'Cybernation and Culture', date: new Date(1966, null), pages: [[92, 103]] }
+        ]},
+        { title: 'Report on Project on Understanding Media', date: new Date(1960, null), type: 'book', selections: [
+            { title: 'Purpose of Project 69', pages: [[1, 4]] },
+            { title: 'General Introduction to the Languages and Grammar of the Media', pages: [[1, 9]] },
+            { title: 'What I Learned on the Project', pages: [[1, 5]] }
+        ]},
+        { title: 'The Mechanical Bride', date: new Date(1951, null), type: 'book', selections: [
+            { title: 'The Great Books', pages: [[43, 45]] },
+            { title: 'Education', pages: [[126, 128]] }
+        ]},
+        { title: 'Multi-media: The Laws of the Media', in: 'The English Journal', date: new Date(1978, null), type: 'book', pages: [[92, 94]] }
     ]
 }
 
@@ -146,7 +201,7 @@ const class07 = {
 } */
 
 // all classes ready to populate the main page
-classElements = [ class01, class02, class03, class10 ]
+classElements = [ class01, class02, class03, class04, class05, class06 ]
 
 // #endregion
 
@@ -159,6 +214,7 @@ classElements.forEach(element => {
     // display class header
     const header = document.createElement('h2')
     header.textContent = element.header
+    if (element.date) header.innerHTML += ` - ${element.date.toDateString()}`
     classContent.appendChild(header)
 
     // create article to place description,
@@ -178,10 +234,14 @@ classElements.forEach(element => {
 })
 
 function appendAssignedReadings(readings, classContent) {
+    // go through assigned readings,
+    // mainly displaying tags, details, and listed selections
     readings.forEach(reading => {
+        // for each reading, display its
+        // title, publication, authors, and date
         if (reading.type == 'video' || reading.type == 'audio') classContent.append(addDigital(reading))
         else if (reading.type == 'book') classContent.append(addBook(reading))
-        else if (reading.type == 'journal') classContent.append(addJournal(reading))
+        else if (reading.type == 'journal' || reading.type == 'magazine') classContent.append(addJournal(reading))
     })
 }
 
@@ -230,6 +290,7 @@ function addTags(item, reading) {
     const tagContainer = document.createElement('div')
     tagContainer.classList.add('tag-container')
     
+    // display tags on a horizontal plane ('a' tag is vital)
     reading.tags.forEach(tag => {
         const pill = document.createElement("a")
         // each tag takes a title,
@@ -249,9 +310,17 @@ function addTags(item, reading) {
 function assembleHeader(itemText, item, reading) {
     if (reading.date) itemText += ` (${reading.date.getFullYear()})`
 
+    if (reading.pages) {
+        let i = 0
+        reading.pages.forEach(excerpt => {
+            if (i <= 0) excerpt.length > 1 ? itemText += `, pp. ${excerpt[0]}-${excerpt[1]}` : itemText += `, p. ${excerpt[0]}`
+            else excerpt.length > 1 ? itemText += `, ${excerpt[0]}-${excerpt[1]}` : itemText += `, ${excerpt[0]}`
+            i++
+        })
+    }
+    
     const title = document.createElement('h3')
     title.innerHTML = itemText
-
     addLink(reading, title)
 
     item.append(title)
@@ -263,6 +332,7 @@ function addLink(reading, title) {
     title.textContent += ' '
 
     const link = document.createElement('a')
+    link.target = '_blank'
     link.href = reading.link
     link.textContent = 'link'
 
@@ -270,9 +340,13 @@ function addLink(reading, title) {
 }
 
 // [ ] fix commas
+// if the reading is broken down into selections,
+// they will appear as an unordered list (which)
+// could be ordered instead if that's preferred
 function addSelections(item, reading) {
     if (!reading.selections) return
 
+    // each selection should contain the name and pages
     const ul = document.createElement('ul')
     reading.selections.forEach(selection => {
         const li = document.createElement('li')
@@ -284,66 +358,13 @@ function addSelections(item, reading) {
                 excerpt.length > 1 ? li.textContent += `pp. ${excerpt[0]}-${excerpt[1]}` : li.textContent += `p. ${excerpt[0]}`
             })
         }
+        // and should be appended to the course content div
+        // which could be swapped for a smaller div instead
         ul.appendChild(li)
     })
     
     item.appendChild(ul)
 }
-
-// runs through class objects
-/* courseElements.forEach(element => {
-    // go through assigned readings,
-    // mainly displaying tags, details, and listed selections
-    element.readings.forEach(reading => {
-        // display tags on a horizontal plane ('a' tag is vital)
-        if (reading.tags) {
-            // a tag container specifies margin and padding
-            const tagContainer = document.createElement('div')
-            tagContainer.classList.add("tag-container")
-            
-            reading.tags.forEach(tag => {
-                const pill = document.createElement("a")
-                // each tag takes a title,
-                pill.textContent = tag.title
-                // a specific class name, and a totalized content tag
-                // which should eventually be collapsed into one to
-                // ensure there are fewer chances for bugs with arr order
-                pill.classList.add(tag.className)
-                pill.classList.add("content-tag")
-
-                tagContainer.appendChild(pill)
-            })
-            // tag container could be appended to a class div instead
-            courseContent.appendChild(tagContainer)
-        }
-        
-        // for each reading, display its
-        // title, publication, authors, and date
-        const header = document.createElement("h3")
-        if (reading.date) header.textContent = reading.source + ` (${reading.date.getFullYear()})`
-        else header.textContent = reading.source
-        // and append it to the course content div
-        courseContent.appendChild(header)
-
-        // if the reading is broken down into selections,
-        // they will appear as an unordered list (which)
-        // could be ordered instead if that's preferred
-        if (reading.selections) {
-            const selectionList = document.createElement("ul")
-            // each selection should contain the name and pages
-            reading.selections.forEach(selection => {
-                const item = document.createElement("li")
-                if (selection.heading && selection.pages) item.textContent = `"${selection.heading}," pp. ${selection.pages}`
-                else if (selection.heading) item.textContent = `"${selection.heading}"`
-                else if (selection.pages) item.textContent = `pp. ${selection.pages}`
-                selectionList.appendChild(item)
-            })
-            // and should be appended to the course content div
-            // which could be swapped for a smaller div instead
-            courseContent.appendChild(selectionList)
-        }
-    })
-}) */
 
 // #endregion
 

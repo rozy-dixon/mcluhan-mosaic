@@ -37,7 +37,7 @@
 
 body {
     font-family: Helvetica, sans-serif;
-    max-width: 75ch;
+    max-width: 70ch;
     min-width: 10ch;
     margin: 0 auto;
     background-color: #ffffff;
@@ -142,74 +142,90 @@ a:hover {
 
 /* REGION */
 
+/* 
+light:
+#eec5d8
+#F8E632
+#b9e1f0
+
+dark:
+#b13800
+#6a3f21
+#97122d
+*/
+
 .mosaic {
-    color: rgb(216, 81, 135);
-    background-color: rgb(255, 240, 163);
-    border: 2px solid rgb(216, 81, 135);
+    color: #b13800;
+    background-color: #eec5d8;
+    border: 2px solid #b13800;
 }
 
+/* locked */
 .hotCool {
-    color: rgb(85, 110, 10);
-    background-color: rgb(246, 200, 240);
-    border: 2px solid rgb(85, 110, 10);
+    color: #6a3f21;
+    background-color: #eec5d8;
+    border: 2px solid #6a3f21;
 }
 
+/* locked */
 .theGlobalVillage {
-    color: rgb(211, 67, 0);
-    background-color: rgb(235, 217, 82);
-    border: 2px solid rgb(211, 67, 0);
+    color: #97122d;
+    background-color: #eec5d8;
+    border: 2px solid #97122d;
 }
 
 .theGutenbergEra {
-    color: rgb(99, 0, 211);
-    background-color: rgb(255, 220, 206);
-    border: 2px solid rgb(99, 0, 211);
+    color: #b13800;
+    background-color: #F8E632;
+    border: 2px solid #b13800;
 }
 
 .theElectricAge {
-    color: rgb(204, 61, 0);
-    background-color: rgb(183, 229, 241);
-    border: 2px solid rgb(204, 61, 0);
+    color: #6a3f21;
+    background-color: #b9e1f0;
+    border: 2px solid #6a3f21;
 }
 
 .figureGround {
-    color: rgb(204, 61, 0);
-    background-color: rgb(183, 229, 241);
-    border: 2px solid rgb(204, 61, 0);
+    color: #97122d;
+    background-color: #F8E632;
+    border: 2px solid #97122d;
 }
 
 .tetrads {
-    color: rgb(204, 61, 0);
-    background-color: rgb(183, 229, 241);
-    border: 2px solid rgb(204, 61, 0);
+    color: #b13800;
+    background-color: #b9e1f0;
+    border: 2px solid #b13800;
 }
 
 .rolesJobs {
-    color: rgb(204, 61, 0);
-    background-color: rgb(183, 229, 241);
-    border: 2px solid rgb(204, 61, 0);
+    color: #6a3f21;
+    background-color: #F8E632;
+    border: 2px solid #6a3f21;
 }
 
 .literacy {
-    color: rgb(204, 61, 0);
-    background-color: rgb(183, 229, 241);
-    border: 2px solid rgb(204, 61, 0);
+    color: #97122d;
+    background-color: #b9e1f0;
+    border: 2px solid #97122d;
 }
 
 .vortex {
-    color: rgb(204, 61, 0);
-    background-color: rgb(183, 229, 241);
-    border: 2px solid rgb(204, 61, 0);
+    color: #3c2792;
+    background-color: #F8E632;
+    border: 2px solid #3c2792;
 }
 
+/* locked */
 .mitm {
-    color: rgb(204, 61, 0);
-    background-color: rgb(183, 229, 241);
-    border: 2px solid rgb(204, 61, 0);
+    color: #3c2792;
+    background-color: #eec5d8;
+    border: 2px solid #3c2792;
 }
 
+/* locked */
 .classroom {
-    color: rgb(204, 61, 0);
-    background-color: rgb(183, 229, 241);
-    border: 2px solid rgb(204, 61, 0);
+    color: #3c2792;
+    background-color: #b9e1f0;
+    border: 2px solid #3c2792;
 }
