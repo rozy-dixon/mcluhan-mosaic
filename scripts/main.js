@@ -201,7 +201,8 @@ const class08 = {
     readings: [
         { title: 'Understanding Media', date: new Date(1964, null), type: 'book', selections: [
             { title: 'The Written Word: An Eye for an Ear', pages: [[81, 88]] }
-        ]}
+        ]},
+        { title: 'Culture Without Literacy', in: 'Explorations 1', date: new Date(1953, null)}
     ]
 }
 
