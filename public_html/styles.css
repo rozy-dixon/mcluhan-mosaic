@@ -46,6 +46,12 @@ body {
     color: #333;
 }
 
+br {
+    display: block;
+    content: "";
+    margin-top: 10px;
+}
+
 article p:first-letter {
     float: left;
     font-family: "Manufacturing Consent", cursive;

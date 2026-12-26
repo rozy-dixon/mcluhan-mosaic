@@ -63,11 +63,27 @@ const tagList = {
  * if the month is unknown, input null
  */
 
+const class00 = {
+    header: 'Week 00: Pre-Assignment',
+    description: `Before class starts, you should familiarize yourself with a few items and concepts that will become major running themes throughout this course and McLuhan's works. Each of these readings are due the first day of class.<br>While accessing this group of texts does not require finding their physical versions, it should be noted that there are two books that will need to be purchased in their physical form for this course: <i>The Medium is the Massage</i> (1967) is due January 7th and <i>Understanding Comics</i> by Scott McCloud is due January 28th.<br>Note that McLuhan's Introduction in <i>Bias of Communication</i> is listed <i>after</i> Innis' selection from the same text. Read in order.`,
+    readings: [
+        { title: 'The Bias of Communication', authors: 'Innis', type: 'book', date: new Date(2008, null), selections: [
+            { title: 'The Bias of Communication', authors: 'Innis', pages: [[33, 60]] },
+            { title: 'Introduction', authors: 'McCluhan', pages: [['vii', 'xvi']] }
+        ]},
+        { title: 'Research Starter: Finnegans Wake by James Joyce', authors: 'Owens', in: 'EBSCO', type: 'journal', date: new Date(2021, null), link: 'https://www.ebsco.com/research-starters/literature-and-writing/finnegans-wake-james-joyce/' },
+        { title: 'The Cambridge Companion to James Joyce', date: new Date(2004, null), type: 'book', selections: [
+            { authors: 'Norris', title: 'Finnegans Wake', pages: [[149, 171]] }
+        ]}, 
+        { title: 'James Joyce Reads From Finnegans Wake (includes text) Anna Livia Plurabelle', authors: 'Art and Lit Matters', date: new Date(2025, 5, 19), link: 'https://www.youtube.com/watch?v=vRBehw9nYkg', type: 'video' }
+    ]
+}
+
 const class01 = {
     header: 'The McLuhan Mosaic',
     description: `During the first week of this inaugural class, you will be focusing on sharing your understandings of McLuhan, whether or not you've explored much of his works at all, and listening to other versions of the same interpretation. As is the tendency with such prominent intellects, there is a rendering of "Marshall McLuhan" in the public consciousness that each of us can contribute a piece of, regardless of our formal familiarity. It may not be comprehensive or true to his self, but it is absolutely a start.`,
     date: new Date(2027, 0, 5),
-    readings: [
+    classmaterial: [
         { title: 'Minisode - The Medium is the Message', authors: 'Folding Ideas', date: new Date(2015, 10, 25), tags: [ tagList.mitm ], type: 'video', link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/watch%3Fv%3DOseOb_wBsi4&ved=2ahUKEwiSlO2OzceYAxX9mYkEHcSIGPkQtwJ6BAgpEAI&usg=AOvVaw1jWYYeAMeERuwCsmRhhQ42' },
         { title: 'Heritage Minutes: Marshall McLuhan', authors: 'Historica Canada', date: new Date(1990, null), tags: [ tagList.mitm, tagList.theGutenbergEra, tagList.theElectricAge ], type: 'video', link: 'https://www.historicacanada.ca/productions/minutes/marshall-mcluhan' }
     ]
@@ -192,34 +208,8 @@ const class10 = {
     ]
 }
 
-/*
-const class04 = {
-    title: "Until the Tumblers Fall", description: "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?",
-    readings: [
-        { source: "Playboy Interview: Marshall McLuhan", date: new Date(1969, null), publication: "Playboy", pages: [ "53-78", "158" ]}
-    ]
-}
-const class05 = {
-    title: "Vortex", description: "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.",
-    readings: [
-        { authors: [ "Poe" ], source: "A Descent into the Maelström", date: new Date(1841, null) },
-        { authors: [ "Lewis" ], source: "Blast", pages: ["1-42"] },
-        { source: "Counterblast 1954 Edition", date: new Date(2011, null), selections: [ { heading: "W. Terrence Gordon, “From Blast to Counterblast”", pages: [ "v-xi" ]}, { heading: "“Counterblast,” “Media Log,” and “Five Sovereign Fingers Taxed the Breath”" } ] },
-        { authors: ["McLuhan", "Parker"], source: "Counterblast", date: new Date(1969, null), selections: [ {heading: "Five Sovereign Fingers Taxed the Breath", pages: ["4-7"]}, {heading: "Media Log", pages: ["47-56"]}]}
-    ]
-}
-const class06 = {
-    title: "Classroom Without Walls", description: "On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue; and equal blame belongs to those who fail in their duty through weakness of will, which is the same as saying through shrinking from toil and pain. These cases are perfectly simple and easy to distinguish. In a free hour, when our power of choice is untrammelled and when nothing prevents our being able to do what we like best, every pleasure is to be welcomed and every pain avoided. But in certain circumstances and owing to the claims of duty or the obligations of business it will frequently occur that pleasures have to be repudiated and annoyances accepted. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains.",
-    readings: [
-        { source: "Cybernetics and Human Culture", date: new Date(1964, null), publication: "Understanding Me" }
-    ]
-}
-const class07 = {
-    title: "Extensions of Man", description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
-} */
-
 // all classes ready to populate the main page
-classElements = [ class01, class02, class03, class04, class05, class06 ]
+classElements = [ class00, class01, class02, class03, class04, class05, class06 ]
 
 // #endregion
 
@@ -244,9 +234,8 @@ classElements.forEach(element => {
     article.appendChild(description)
     classContent.appendChild(article)
 
-    if (!element.readings) return
-
-    appendAssignedReadings(element.readings, classContent)
+    if (element.readings) appendAssignedReadings(element.readings, classContent)
+    if (element.classmaterial) appendClassMaterials(element.classmaterial, classContent)
 
     const hr = document.createElement('hr')
     classContent.appendChild(hr)
@@ -255,6 +244,10 @@ classElements.forEach(element => {
 })
 
 function appendAssignedReadings(readings, classContent) {
+    const header = document.createElement('h4')
+    header.innerText = 'assigned readings:'
+    classContent.appendChild(header)
+
     // go through assigned readings,
     // mainly displaying tags, details, and listed selections
     readings.forEach(reading => {
@@ -263,6 +256,19 @@ function appendAssignedReadings(readings, classContent) {
         if (reading.type == 'video' || reading.type == 'audio') classContent.append(addDigital(reading))
         else if (reading.type == 'book') classContent.append(addBook(reading))
         else if (reading.type == 'journal' || reading.type == 'magazine') classContent.append(addJournal(reading))
+    })
+}
+
+function appendClassMaterials(classmaterial, classContent) {
+    const header = document.createElement('h4')
+    header.innerText = 'in-class material:'
+    classContent.appendChild(header)
+
+    // go through materials shown in class
+    classmaterial.forEach(piece => {
+        if (piece.type == 'video' || piece.type == 'audio') classContent.append(addDigital(piece))
+        else if (piece.type == 'book') classContent.append(addBook(piece))
+        else if (piece.type == 'journal' || piece.type == 'magazine') classContent.append(addJournal(piece))
     })
 }
 
@@ -339,7 +345,7 @@ function assembleHeader(itemText, item, reading) {
             i++
         })
     }
-    
+
     const title = document.createElement('h3')
     title.innerHTML = itemText
     addLink(reading, title)
@@ -350,14 +356,14 @@ function assembleHeader(itemText, item, reading) {
 function addLink(reading, title) {
     if (!reading.link) return
 
-    title.textContent += ' '
+    title.innerHTML += ' '
 
     const link = document.createElement('a')
     link.target = '_blank'
     link.href = reading.link
     link.textContent = 'link'
 
-    title.append(link)
+    title.appendChild(link)
 }
 
 // [ ] fix commas

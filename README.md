@@ -37,6 +37,12 @@ tag markers? perhaps using [header markers](https://una.im/scroll-target-group/)
     - [ ] allow class description to be optional
 - [ ] add prettier
 - [ ] add class nav
+- [ ] nathan's css/style pass
+    - [ ] divider lines
+    - [ ] odd spacing with manufactured consent characters
+    - [ ] font pass
+    - [ ] header sizes
+    - [ ] spacing funkiness
 
 ## TO TAG
 
