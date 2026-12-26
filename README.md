@@ -1,30 +1,3 @@
-# TODO
-
-- [ ] clean up prototype code
-    - [X] fix date functionality (rozy)
-    - [ ] edit source type functionality
-    - [ ] create factory functions
-        - [ ] rename confusing objects
-    - [X] comment code for editability (rozy)
-    - [ ] break up js into a multi-file structure
-- [ ] go through and tag (taggable) sources
-    - [X] folding ideas - marshall mcluhan minisode (rozy)
-- [ ] (for fun) pixelize fonts button
-- [X] toggle tag visibility
-- [ ] when selecting a tag, highlight related reading in matching background color
-- [ ] borrow tags from mcluhan explosion casebook (nathan)
-    - [ ] audit colors
-- [ ] add up and down arrow functionality when selecting tags
-- [ ] add class archive section
-- [ ] perhaps link to McLuhan Mosaic digital humanities ideas?
-    - [ ] gutenberg galaxy field view
-- [ ] add learning objectives
-- [ ] write descriptions for classes
-- [ ] set up requirements in factory functions
-    - [ ] require class title
-    - [ ] allow class description to be optional
-- [ ] add prettier
-
 # DESIGN SPEC
 
 tag markers? perhaps using [header markers](https://una.im/scroll-target-group/) (as well or) as a template?
@@ -40,3 +13,35 @@ tag markers? perhaps using [header markers](https://una.im/scroll-target-group/)
 4. you should see `[Day Mon  X XX:XX:XX 20XX] PHP 8.5.4 Development Server (http://localhost:8000) started`
 5. right click `http://localhost:8000`
 6. ctrl+R to reload the page as you update the repo
+
+# TODO
+
+- [ ] clean up prototype code
+    - [X] fix date functionality (rozy)
+    - [X] edit source type functionality
+    - [X] create factory functions
+        - [X] rename confusing objects
+    - [X] comment code for editability (rozy)
+    - [ ] break up js into a multi-file structure
+- [X] toggle tag visibility
+- [X] when selecting a tag, highlight related reading in matching background color
+- [X] borrow tags from mcluhan explosion casebook (nathan)
+    - [X] audit colors
+- [ ] add up and down arrow functionality when selecting tags
+- [ ] add class archive section
+- [ ] perhaps link to McLuhan Mosaic digital humanities ideas?
+    - [ ] gutenberg galaxy field view
+- [ ] add learning objectives
+- [ ] set up requirements in factory functions
+    - [ ] require class title
+    - [ ] allow class description to be optional
+- [ ] add prettier
+- [ ] add class nav
+
+## TO TAG
+
+- [ ]
+
+## TO DESCRIBE
+
+- [ ]

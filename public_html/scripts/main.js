@@ -164,6 +164,24 @@ const class06 = {
     ]
 }
 
+const class07 = {
+    header: '',
+    description: null,
+    date: new Date(2027, 0, 26),
+    readings: [
+        
+    ]
+}
+
+const class08 = {
+    header: '',
+    description: null,
+    date: new Date(2027, 0, 28),
+    readings: [
+
+    ]
+}
+
 const class10 = {
     header: 'Laws of Media',
     description: null,
@@ -229,6 +247,9 @@ classElements.forEach(element => {
     if (!element.readings) return
 
     appendAssignedReadings(element.readings, classContent)
+
+    const hr = document.createElement('hr')
+    classContent.appendChild(hr)
 
     courseContent.appendChild(classContent)
 })
