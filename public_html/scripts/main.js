@@ -181,20 +181,27 @@ const class06 = {
 }
 
 const class07 = {
-    header: '',
+    header: 'Extensions of Man',
     description: null,
     date: new Date(2027, 0, 26),
     readings: [
-        
+        { title: 'Understanding Media', date: new Date(1964, null), type: 'book', selections: [
+            { title: 'Part I', pages: [[7, 73]] }
+        ]}
+    ],
+    classmaterial: [
+        { title: 'Typing McLuhan', authors: 'Altice', date: new Date(2014, null), type: 'art', link: 'http://metopal.com/portfolio/project-mcluhan.php' }
     ]
 }
 
 const class08 = {
-    header: '',
+    header: 'Literacy and Magic',
     description: null,
     date: new Date(2027, 0, 28),
     readings: [
-
+        { title: 'Understanding Media', date: new Date(1964, null), type: 'book', selections: [
+            { title: 'The Written Word: An Eye for an Ear', pages: [[81, 88]] }
+        ]}
     ]
 }
 
@@ -209,7 +216,7 @@ const class10 = {
 }
 
 // all classes ready to populate the main page
-classElements = [ class00, class01, class02, class03, class04, class05, class06 ]
+classElements = [ class00, class01, class02, class03, class04, class05, class06, class07, class08 ]
 
 // #endregion
 
@@ -253,7 +260,7 @@ function appendAssignedReadings(readings, classContent) {
     readings.forEach(reading => {
         // for each reading, display its
         // title, publication, authors, and date
-        if (reading.type == 'video' || reading.type == 'audio') classContent.append(addDigital(reading))
+        if (reading.type == 'video' || reading.type == 'audio' || reading.type == 'art') classContent.append(addDigital(reading))
         else if (reading.type == 'book') classContent.append(addBook(reading))
         else if (reading.type == 'journal' || reading.type == 'magazine') classContent.append(addJournal(reading))
     })
@@ -266,7 +273,7 @@ function appendClassMaterials(classmaterial, classContent) {
 
     // go through materials shown in class
     classmaterial.forEach(piece => {
-        if (piece.type == 'video' || piece.type == 'audio') classContent.append(addDigital(piece))
+        if (piece.type == 'video' || piece.type == 'audio' || piece.type == 'art') classContent.append(addDigital(piece))
         else if (piece.type == 'book') classContent.append(addBook(piece))
         else if (piece.type == 'journal' || piece.type == 'magazine') classContent.append(addJournal(piece))
     })
