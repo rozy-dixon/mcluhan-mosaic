@@ -195,29 +195,150 @@ const class07 = {
 }
 
 const class08 = {
-    header: 'Literacy and Magic',
+    header: 'Understanding Comics',
     description: null,
     date: new Date(2027, 0, 28),
+    readings: [
+        { authors: 'McCloud', title: 'Understanding Comics', date: new Date(1993, null), type: 'book' }
+    ]
+}
+
+const class09 = {
+    header: 'Literacy and Magic',
+    description: null,
+    date: new Date(2027, 1, 2),
     readings: [
         { title: 'Understanding Media', date: new Date(1964, null), type: 'book', selections: [
             { title: 'The Written Word: An Eye for an Ear', pages: [[81, 88]] }
         ]},
-        { title: 'Culture Without Literacy', in: 'Explorations 1', date: new Date(1953, null)}
+        { title: 'Culture Without Literacy', in: 'Explorations 1', date: new Date(1953, null), type: 'journal', pages: [[117, 127]] },
+        { title: 'We Need a New Picture of Knowledge', in: 'New Insights and the Curriculum', date: new Date(1963, null), type: 'journal', pages: [[57, 70]] },
+        { authors: 'Cavell (ed.)', title: 'On the Nature of Media', date: new Date(2016, null), type: 'book', selections: [
+            { authors: 'McLuhan', title: 'Do books matter?', date: new Date(1973, null), pages: [[209, 220]] }
+        ]},
+        { authors: 'Carothers', title: 'Culture, Psychiatry, and the Written Word', date: new Date(1959, null), in: 'Psychiatry', type: 'journal', pages: [[307, 320]] }
     ]
 }
 
 const class10 = {
     header: 'Laws of Media',
     description: null,
+    date: new Date(2027, 1, 4),
     readings: [
         { title: 'From Cliché to Archetype', date: new Date(1970, null), type: 'book', selections: [
-            { title: 'Fundamentals', pages: [['xiii']] }
+            { title: 'Fundamentals', pages: [['xiii']] },
+            { title: 'Introduction', pages: [[94, 107]] },
+            { title: 'Retrieval', pages: [[157, 160]] }
+        ]},
+        // - [ ] fix innertext/innerHTML so journals are not all italics
+        { title: 'McLuhan’s Laws of the Media', in: 'Technology and Culture Vol 16 (1)', type: 'journal', date: new Date(1975, null), pages: [[74, 78]] },
+        // - [ ] allow titles to be unquoted
+        { title: 'Laws of the Media', date: new Date(1977, null), selections: [
+            { title: `Levinson's Introduction`, pages: [[320, 321]] }
+        ]}, 
+        { title: 'Laws of Media: The New Science', type: 'book', date: new Date(1988), authors: 'M. McLuhan & E. McLuhan', selections: [
+            { title: 'Preface', pages: [['vii', 'xi']] },
+            { title: 'Introduction', pages: [[3, 11]] },
+            { title: 'Chapter 1', pages: [[13, 21]] }
         ]}
     ]
 }
 
+const class11 = {
+    header: 'Tetrads',
+    description: null,
+    date: new Date(2027, 1, 9),
+    readings: [
+        { title: 'Laws of Media: The New Science', authors: 'M. McLuhan & E. McLuhan', type: 'book', date: new Date(1988), selections: [
+            { title: 'Chapter 3', pages: [[93, 121], [127, 128]] },
+            { title: 'Chapter 4', pages: [[129, 214]] }
+        ]},
+        { title: 'The Global Village', date: new Date(1989, null), authors: 'McLuhan & Powers', selections: [
+            { title: 'A Glossary of Tetrads', pages: [[167, 178]] }
+        ]},
+        { title: 'I ran Spotify through a 1960s media theory to predict what kills it.', type: 'video', authors: 'Chords And Discords', date: new Date(2026, 7, 9), link: 'https://youtu.be/zQgtS2S_SZk?si=d5-7xIPpbS_KjSlK' }
+    ]
+}
+
+const class12 = {
+    header: 'Mechanical Bride',
+    description: null,
+    date: new Date(2027, 1, 11),
+    readings: [
+        
+    ]
+}
+
+const class13 = {
+    header: 'Woman in a Mirror',
+    description: null,
+    date: new Date(2027, 1, 16),
+    readings: [
+        
+    ]
+}
+
+const class14 = {
+    header: 'SWPACA (Nathan + Rozy out)',
+    description: null,
+    date: new Date(2027, 1, 18),
+}
+
+const class15 = {
+    header: 'Art & Environment',
+    description: null,
+    date: new Date(2027, 1, 23),
+    readings: [
+        
+    ]
+}
+
+const class16 = {
+    header: 'Politics in the Global Village',
+    description: null,
+    date: new Date(2027, 1, 25),
+    readings: [
+        
+    ]
+}
+
+const class17 = {
+    header: 'The Future of Education',
+    description: null,
+    date: new Date(2027, 2, 2),
+    readings: [
+        
+    ]
+}
+
+const class18 = {
+    header: 'Culture is Our Business',
+    description: null,
+    date: new Date(2027, 2, 4),
+    readings: [
+        
+    ]
+}
+const class19 = {
+    header: 'McLuhan Hot & Cool',
+    description: null,
+    date: new Date(2027, 2, 9),
+    readings: [
+        
+    ]
+}
+const class20 = {
+    header: 'What Good Is It To Be Aware?',
+    description: null,
+    date: new Date(2027, 2, 11),
+    readings: [
+        
+    ]
+}
+
+
 // all classes ready to populate the main page
-classElements = [ class00, class01, class02, class03, class04, class05, class06, class07, class08 ]
+classElements = [ class00, class01, class02, class03, class04, class05, class06, class07, class08, class09, class10, class11, class12, class13, class14, class15, class16, class17, class18, class19, class20 ]
 
 // #endregion
 
