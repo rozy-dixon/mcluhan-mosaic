@@ -265,7 +265,22 @@ const class12 = {
     description: null,
     date: new Date(2027, 1, 11),
     readings: [
-        
+        { title: 'The Mechanical Bride', date: new Date(1951, null), type: 'book', selections: [
+            { title: 'Blondie', pages: [[68, 69]] },
+            { title: 'Looking Up to My Son', pages: [[76, 78]] },
+            { title: `Husband's Choice`, pages: [[82, 84]] },
+            { title: 'The Mechanical Bride', pages: [[98, 101]] },
+            { title: 'First Breakfast at Home', pages: [[110, 112]] }
+        ]},
+        { title: 'Understanding Media', date: new Date(1964, null), type: 'book', selections: [
+            { title: 'Motorcar: The Mechanical Bride', pages: [[217, 225]] }
+        ]},
+        { title: 'Culture is Our Business', date: new Date(1970, null), type: 'book', selections: [
+            { title: 'Jung and Easily Freudened', pages: [[121, 129]] },
+            { title: 'Plus C’est la Même Chose', pages: [[299, 309]] },
+            { title: 'Help Beautify Junk Yards', pages: [[311, 323]] }
+        ]},
+        { title: 'Why are all the cool girls making That Face?', authors: 'Mina Le', date: new Date(2026, 6, 12), link: 'https://www.youtube.com/watch?v=0ACvZcA5NzY', type: 'video' }
     ]
 }
 
