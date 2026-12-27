@@ -289,7 +289,20 @@ const class13 = {
     description: null,
     date: new Date(2027, 1, 16),
     readings: [
-        
+        { title: 'On the Nature of Media', date: new Date(2016, null), authors: 'Cavell (ed.)', type: 'book', selections: [
+            { authors: 'McLuhan', title: 'The Future of Sex', date: new Date(1967, null), pages: [[129, 142]] },
+            { authors: 'McLuhan', title: 'McLuhan Looks at Fashion', date: new Date(1968, null), pages: [[147, 162]] }
+        ]},
+        { title: 'The Mechanical Bride', date: new Date(1951, null), type: 'book', selections: [
+            { title: 'Men of Distinction', pages: [[56, 59]] },
+            { title: 'The Bold Look', pages: [[70, 72]] },
+            { title: `From Top to Toe`, pages: [[73, 75]] },
+            { title: 'Woman in a Mirror', pages: [[80, 82]] },
+            { title: 'Love-Goddess Assembly Line', pages: [[93, 97]] }
+        ]},
+        { title: 'Understanding Media', date: new Date(1964, null), type: 'book', selections: [
+            { title: 'Clothing: Our Extended Skin', pages: [[119, 122]] }
+        ]}
     ]
 }
 
@@ -304,7 +317,12 @@ const class15 = {
     description: null,
     date: new Date(2027, 1, 23),
     readings: [
-        
+        { title: 'The Invisible Environment: The Future of an Erosion', in: 'Perspecta Vol. 11', date: new Date(1967, null), pages: [[161, 167]], type: 'journal' },
+        { title: 'Through the Vanishing Point: Space in Poetry and Painting', authors: 'McLuhan & Parker', date: new Date(1968, null), type: 'book', selections: [
+            { title: 'The Emperor’s New Clothes', pages: [[237, 261]] },
+            { title: 'Appendices', pages: [[263, 267]] }
+        ]},
+        { title: 'The Argument: Causality in the Electric World', authors: 'McLuhan & Nevitt', in: 'Technology and Culture, Vol. 14, No. 1', date: new Date(1973, null), pages: [[1, 18]], type: 'journal' }
     ]
 }
 
@@ -313,7 +331,16 @@ const class16 = {
     description: null,
     date: new Date(2027, 1, 25),
     readings: [
-        
+        { title: 'Understanding Media', date: new Date(1964, null), type: 'book', selections: [
+            { title: 'Press: Government by News Leak', pages: [[203, 216]] },
+            { title: 'Roads and Paper Routes', pages: [[89, 105]] }
+        ]},
+        { title: 'Technology and Political Change', in: 'International Journal', date: new Date(1952, null), type: 'journal', pages: [[189, 195]] },
+        { title: 'What’s Human about Man is his Technology', authors: 'Medawar', in: 'The Smithsonian', date: new Date(1978, null), pages: [[22, 28]], type: 'magazine' },
+        { title: 'The Mechanical Bride', date: new Date(1951, null), type: 'book', selections: [
+            { title: 'Nose for News', pages: [[5, 7]] },
+            { title: 'Ballet Luce', pages: [[9, 11]] }
+        ]},
     ]
 }
 
@@ -322,7 +349,19 @@ const class17 = {
     description: null,
     date: new Date(2027, 2, 2),
     readings: [
-        
+        { authors: 'McLuhan & Schoeck', title: 'Voices of Literature', date: new Date(1969, null), type: 'book', selections: [
+            { title: 'General Introduction', pages: [['iii']] },
+            { title: 'Ballads and Narrative Poems', pages: [['viii'], [1, 2]] },
+            { title: 'Poems of Characterization', pages: [[80, 82]] },
+            { title: 'Cleopatra', pages: [[92, 94]] },
+            { title: 'Young Harry', pages: [[94, 96]] },
+            { title: 'Poems of Comment and Criticism', pages: [[130, 132]] },
+            { title: 'Lyric Poems', pages: [[170, 171]] },
+            { title: 'About the Illustrations', pages: [[254, 255]] }
+        ]},
+        { title: 'A Historical Approach to the Media', in: 'Teachers College Record', date: new Date(1955, null), type: 'journal', pages: [[104, 110]] },
+        { title: 'Educational Effects of Mass Media of Communication', in: 'Teachers College Record', type: 'journal', date: new Date(1956, null), pages: [[400, 403]] },
+        { authors: 'McLuhan & Leonard', title: 'The Future of Education: The Class of 1989', in: 'Look', type: 'magazine', date: new Date(1967, null), pages: [[23, 25]] }
     ]
 }
 
@@ -331,7 +370,17 @@ const class18 = {
     description: null,
     date: new Date(2027, 2, 4),
     readings: [
-        
+        { title: 'Culture is Our Business', date: new Date(1970, null), type: 'book', selections: [
+            { title: `Author’s Note`, pages: [[7, 8]] },
+            { title: 'The Pool of Space', pages: [[109, 119]] },
+            { title: 'Political Gap', pages: [[51, 61]] }
+        ]},
+        { authors: 'Peckolick', title: 'Teaching Type to Talk', type: 'book', date: new Date(2013, null), selections: [
+            { title: 'Culture is Our Business spread', pages: [[78]] }
+        ]},
+        { authors: 'M. McLuhan, Hutchon, & E. McLuhan', type: 'book', title: 'City as Classroom', date: new Date(1977, null), selections: [
+            { title: '4. Exploring your culture through its advertising', pages: [[157, 161]] }
+        ]}
     ]
 }
 const class19 = {
@@ -339,15 +388,31 @@ const class19 = {
     description: null,
     date: new Date(2027, 2, 9),
     readings: [
-        
+        { title: 'Review of The Mechanical Bride', in: 'Bulletin from Virginia Kirkus’ Bookshop Service', type: 'magazine', date: new Date(1951, null), pages: [[90]] },
+        { authors: 'Baudrillard', title: `Review of Marshall McLuhan's Understanding Media`, type: 'collection', date: new Date(1967, null), pages: [[39, 44]] },
+        { authors: 'Wolfe', title: 'McLuhan: through electric circuitry to God', type: 'magazine', in: 'Chicago Tribune', date: new Date(1968, null), pages: [['j4']] },
+        { authors: 'Levinson', title: `McLuhan's Space`, in: 'Journal of Social and Evolutionary Systems', type: 'journal', date: new Date(1993, null), pages: [[113, 118]] }
+    ],
+    classmaterial: [
+        { title: 'Woody Allen meets Marshall McLuhan', link: 'https://youtu.be/sXJ8tKRlW3E?si=uAYRQm5xe6g8lZ1X', type: 'video' }
     ]
 }
 const class20 = {
     header: 'What Good Is It To Be Aware?',
-    description: null,
+    description: `For our final class, you'll reread one of your first assigned readings for this class, <i>The Medium is the Massage</i> (1967), which you also engaged with in video and audio. While you read, you will draw connections between that text and the myriad of others you've read throughout the quarter. Where else does MvLuhan make the points he reiterates in <i>Massage</i>? How does he go about making those points elsewhere and how are they different in this text?`,
     date: new Date(2027, 2, 11),
     readings: [
-        
+        { title: 'The Medium is the Massage', date: new Date(1967, null), tags: [ tagList.mitm, tagList.theElectricAge, tagList.theGlobalVillage, tagList.literacy ], type: 'book' },
+        { authors: 'S. McLuhan & Staines', title: 'Understanding Me: Lectures and Interviews', dates: new Date(2005, null), type: 'book', selections: [
+            { title: 'The Medium Is the Massage', dates: new Date(1966, null), pages: [[76, 97]] }
+        ]},
+        { authors: 'McLuhan & Powers', title: 'The Global Village', date: new Date(1989, null), type: 'book', selections: [
+            { title: 'Preface', pages: [['vii', 'xiii']] },
+            { title: 'Global Robotism: The Satisfactions', pages: [[83, 91]] }
+        ]},
+        { authors: 'M. McLuhan, Hutchon, & E. McLuhan', type: 'book', title: 'City as Classroom', date: new Date(1977, null), selections: [
+            { title: '5. How to Relate to Your Own Time', pages: [[165, 174]] }
+        ]}
     ]
 }
 
@@ -399,7 +464,7 @@ function appendAssignedReadings(readings, classContent) {
         // title, publication, authors, and date
         if (reading.type == 'video' || reading.type == 'audio' || reading.type == 'art') classContent.append(addDigital(reading))
         else if (reading.type == 'book') classContent.append(addBook(reading))
-        else if (reading.type == 'journal' || reading.type == 'magazine') classContent.append(addJournal(reading))
+        else if (reading.type == 'journal' || reading.type == 'magazine' || reading.type == 'collection' ) classContent.append(addJournal(reading))
     })
 }
 
@@ -412,7 +477,7 @@ function appendClassMaterials(classmaterial, classContent) {
     classmaterial.forEach(piece => {
         if (piece.type == 'video' || piece.type == 'audio' || piece.type == 'art') classContent.append(addDigital(piece))
         else if (piece.type == 'book') classContent.append(addBook(piece))
-        else if (piece.type == 'journal' || piece.type == 'magazine') classContent.append(addJournal(piece))
+        else if (piece.type == 'journal' || piece.type == 'magazine' || piece.type == 'collection' ) classContent.append(addJournal(piece))
     })
 }
 
@@ -446,7 +511,8 @@ function addJournal(reading) {
     const item = document.createElement('div')
     item.classList.add('assigned-reading-item')
 
-    reading.authors ? itemText = `${reading.authors}, "${reading.title}" in <i>${reading.in}</i>` : itemText = `"${reading.title}" in <i>${reading.in}</i>`
+    reading.authors ? itemText = `${reading.authors}, "${reading.title}"` : itemText = `"${reading.title}"`
+    if (reading.in) itemText += ` in <i>${reading.in}</i>`
     assembleHeader(itemText, item, reading)
 
     addTags(item, reading)
