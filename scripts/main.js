@@ -65,7 +65,7 @@ const tagList = {
 
 const class00 = {
     header: 'Week 00: Pre-Assignment',
-    description: `Before class starts, you should familiarize yourself with a few items and concepts that will become major running themes throughout this course and McLuhan's works. Each of these readings are due the first day of class.<br>While accessing this group of texts does not require finding their physical versions, it should be noted that there are two books that will need to be purchased in their physical form for this course: <i>The Medium is the Massage</i> (1967) is due January 7th and <i>Understanding Comics</i> by Scott McCloud is due January 28th.<br>Note that McLuhan's Introduction in <i>Bias of Communication</i> is listed <i>after</i> Innis' selection from the same text. Read in order.`,
+    description: `In preparation for our first meeting, there’s a few important instructions and resources to pass along. We have one required purchase: McLuhan’s and Fiore’s collaborative text experiment, The Medium is the Massage, first published in 1967. Any edition will do. Though not required, we’d also recommend picking up Scott McCloud’s Understanding Comics (1993), as we’ll be reading it in full in week 4. We wanted you to be aware of some preliminary “Week 0” readings that we’d like you to have done by the first week of class. Aside from the online article and YouTube video linked above, you can find these and all other class readings in our shared Drive folder. All readings are prefixed with a week number and a letter to help you stay organized and read things in our prescribed order (e.g., W03B is the second text for week 3). Read in order! For more details related to class navigation, expectations, and our generative AI policy, please reference the welcome e-mail.`,
     readings: [
         { title: 'The Bias of Communication', authors: 'Innis', type: 'book', date: new Date(2008, null), selections: [
             { title: 'The Bias of Communication', authors: 'Innis', pages: [[33, 60]] },
@@ -81,7 +81,7 @@ const class00 = {
 
 const class01 = {
     header: 'The McLuhan Mosaic',
-    description: `During the first week of this inaugural class, you will be focusing on sharing your understandings of McLuhan, whether or not you've explored much of his works at all, and listening to other versions of the same interpretation. As is the tendency with such prominent intellects, there is a rendering of "Marshall McLuhan" in the public consciousness that each of us can contribute a piece of, regardless of our formal familiarity. It may not be comprehensive or true to his self, but it is absolutely a start.`,
+    description: null,
     date: new Date(2027, 0, 5),
     classmaterial: [
         { title: 'Minisode - The Medium is the Message', authors: 'Folding Ideas', date: new Date(2015, 10, 25), tags: [ tagList.mitm ], type: 'video', link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/watch%3Fv%3DOseOb_wBsi4&ved=2ahUKEwiSlO2OzceYAxX9mYkEHcSIGPkQtwJ6BAgpEAI&usg=AOvVaw1jWYYeAMeERuwCsmRhhQ42' },
@@ -91,7 +91,7 @@ const class01 = {
 
 const class02 = {
     header: 'An Inventory of Effects',
-    description: 'To prepare for this class period, you will read, watch, and listen to alternate versions of <i>The Medium is the Massage</i>. The first listed item refers to the book, which you will have purchased prior to the beginning of class. The second listed item refers to the documentary. The third listed item refers to the audio recording. All were published in 1967.',
+    description: null,
     date: new Date(2027, 0, 7),
     readings: [
         { title: 'The Medium is the Massage', date: new Date(1967, null), tags: [ tagList.mitm, tagList.theElectricAge, tagList.theGlobalVillage, tagList.literacy ], type: 'book' },
@@ -399,7 +399,7 @@ const class19 = {
 }
 const class20 = {
     header: 'What Good Is It To Be Aware?',
-    description: `For our final class, you'll reread one of your first assigned readings for this class, <i>The Medium is the Massage</i> (1967), which you also engaged with in video and audio. While you read, you will draw connections between that text and the myriad of others you've read throughout the quarter. Where else does MvLuhan make the points he reiterates in <i>Massage</i>? How does he go about making those points elsewhere and how are they different in this text?`,
+    description: null,
     date: new Date(2027, 2, 11),
     readings: [
         { title: 'The Medium is the Massage', date: new Date(1967, null), tags: [ tagList.mitm, tagList.theElectricAge, tagList.theGlobalVillage, tagList.literacy ], type: 'book' },
